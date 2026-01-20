@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  background-color: #FDFCFB; /* Soft off-white background */
+  color: #2D3436;
+}
+
+@layer utilities {
+  .text-balance { text-wrap: balance; }
+}
+
+/* Custom soft shadows and rounded corners */
+.soft-card {
+  @apply bg-white rounded-[32px] shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-gray-50;
+}
+
+.btn-primary {
+  @apply bg-[#FF8A65] hover:bg-[#FF7043] text-white font-semibold py-4 px-8 rounded-2xl transition-all active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-[#F3F4F6] hover:bg-[#E5E7EB] text-[#4B5563] font-semibold py-4 px-8 rounded-2xl transition-all active:scale-95;
+}
